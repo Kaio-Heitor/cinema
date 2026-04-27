@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Opcional: Garante que o fundo seja sempre escuro */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #09090b; /* Equivalente ao zinc-950 */
+}
