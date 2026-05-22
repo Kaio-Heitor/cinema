@@ -3,10 +3,8 @@ import { useRouter } from 'vue-router'
 
 const router = useRouter()
 
-// Função para simular o logout
 const handleLogout = () => {
-  // Aqui você poderia limpar tokens de autenticação se houvesse
-  router.push('/')
+  router.push('/cadastro')
 }
 </script>
 
@@ -85,19 +83,29 @@ const handleLogout = () => {
       </div>
 
     </div>
-
-
   </div>
 </template>
 
 <style scoped>
-.animate-in { animation: fadeIn 0.4s ease-out; }
-@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.animate-in { 
+  animation: fadeIn 0.4s ease-out; 
+}
 
-/* Garantir que a barra de rolagem não apareça */
+@keyframes fadeIn { 
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  } 
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  } 
+}
+
 .min-h-screen {
   scrollbar-width: none;
 }
+
 .min-h-screen::-webkit-scrollbar {
   display: none;
 }

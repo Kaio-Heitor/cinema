@@ -14,12 +14,12 @@ const categories = [
 ]
 
 const recommended = ref([
-  { title: 'Cyber Odyssey', genre: 'Sci-Fi', duration: '2h 45m', rating: '8.9', image: 'https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZno4Yv2oG6oP.jpg' },
-  { title: 'Neon Nightfall', genre: 'Action', duration: '1h 58m', rating: '7.4', image: 'https://image.tmdb.org/t/p/w500/r7DuyYJ0szZ1ueycZJpYp2BrpOO.jpg' },
-  { title: 'The Last Horizon', genre: 'Drama', duration: '3h 12m', rating: '9.2', image: 'https://image.tmdb.org/t/p/w500/7YpSAnInX89T878C0vG8vXI6tS6.jpg' },
-  { title: 'Zero Protocol', genre: 'Thriller', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' },
-  { title: 'Zero Protocol', genre: 'Thriller', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' },
-  { title: 'Zero Protocol', genre: 'Thriller', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' }
+  { title: 'Titanic', genre: 'Sci-Fi', duration: '2h 45m', rating: '8.9', image: 'https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZno4Yv2oG6oP.jpg' },
+  { title: 'Coringa', genre: 'Action', duration: '1h 58m', rating: '7.4', image: 'https://image.tmdb.org/t/p/w500/r7DuyYJ0szZ1ueycZJpYp2BrpOO.jpg' },
+  { title: 'Frozen', genre: 'Drama', duration: '3h 12m', rating: '9.2', image: 'https://image.tmdb.org/t/p/w500/7YpSAnInX89T878C0vG8vXI6tS6.jpg' },
+  { title: 'Jurassic Park', genre: 'Aventura', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' },
+  { title: 'Harry Potter', genre: 'Fantasia', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' },
+  { title: 'Toy Story', genre: 'Animação', duration: '2h 05m', rating: '8.1', image: 'https://image.tmdb.org/t/p/w500/k68nPLb9716C9H9t9rB36Bs6hpz.jpg' }
 ])
 </script>
 

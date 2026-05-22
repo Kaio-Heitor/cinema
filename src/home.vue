@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue'
+import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 
 const router = useRouter()
@@ -8,16 +8,26 @@ const featuredMovie = {
   title: "Homem de ferro",
   // Adicionei a sinopse aqui
   description: "Tony Stark, um bilionário industrial e mestre engenheiro, constrói uma armadura tecnologicamente avançada para combater o crime após ser mantido refém.",
-  image: "https://imgs.search.brave.com/mOhQd12xqOa5yaRZIbnD3FPp-SsXzGlZGSfp7_hH_xU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvaXJv/bi1tYW4tYmFja2dy/b3VuZC0yeDR0Y2Fm/em80Y2F5OGozLmpw/Zw"
+  image: "https://wallpapers.com/images/hd/iron-man-background-2x4tcafzo4cay8j3.jpg"
 }
 
-const nowPlaying = ref([
-  { id: 1, title: "The Batman", rating: "4.8", image: "https://uauposters.com.br/media/catalog/product/cache/1/small_image/333x500/9df78eab33525d08d6e5fb8d27136e95/2/5/258820220222-uau-posters-the-batman-filmes-1.jpg" },
-  { id: 2, title: "Homem-Aranha", rating: "4.5", image: "https://uauposters.com.br/media/catalog/product/cache/1/small_image/333x500/9df78eab33525d08d6e5fb8d27136e95/1/6/162320140525-uau-posters-filmes-homem-aranha--spider-man-tobey-2.jpg" },
-  { id: 3, title: "Hellraiser", rating: "4.7", image: "https://uauposters.com.br/media/catalog/product/cache/1/thumbnail/800x930/9df78eab33525d08d6e5fb8d27136e95/8/0/800820251110-uau-posters-hellraiser-terror-filmes.jpg" },
-  { id: 4, title: "Interstellar", rating: "4.6", image: "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" },
-  { id: 5, title: "Doutor Estranho", rating: "4.4", image: "https://uauposters.com.br/media/catalog/product/cache/1/small_image/333x500/9df78eab33525d08d6e5fb8d27136e95/2/5/250120220222-uau-posters-doctor-strange-in-the-multiverse-of-madness-doutor-estranho-no-multiverso-da-loucura-filmes-1.jpg" }
-])
+const nowPlaying = ref([])
+
+onMounted(async () => {
+  try {
+    const response = await fetch('http://localhost:3000/api/filmes')
+    const data = await response.json()
+
+    nowPlaying.value = data.map(filme => ({
+      id: filme.id,
+      title: filme.titulo,
+      rating: "4.8",
+      image: filme.imagem
+    }))
+  } catch (error) {
+    console.log('Erro ao buscar filmes:', error)
+  }
+})
 </script>
 
 <template>
@@ -49,7 +59,13 @@ const nowPlaying = ref([
         </p>
 
         <div class="flex gap-2">
-          <button class="bg-cyan-400 text-black px-4 py-2 rounded-lg font-black uppercase text-xl">Ingresso</button>
+          <router-link to="/filme/6" class="btn-ingresso">
+  SESSÕES
+</router-link>
+          <button class="btn-trailer">
+            TRAILER
+          </button>
+         
         </div>
       </div>
     </section>

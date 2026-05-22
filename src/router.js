@@ -5,6 +5,8 @@ import Cadeira from './cadeira.vue'
 import Ingresso from './ingressos.vue'
 import Perfil from './perfil.vue'
 import Pesquisa from './pesquisa.vue'
+import Cadastro from './cadastro.vue' 
+import login from './login.vue'
 
 const routes = [
   { path: '/', component: Home },
@@ -12,7 +14,12 @@ const routes = [
   { path: '/assentos/:id', component: Cadeira },
   { path: '/ingresso/:id', component: Ingresso },
   { path: '/perfil', component: Perfil },
-  { path: '/pesquisa', component: Pesquisa }
+  { path: '/pesquisa', component: Pesquisa },
+  { path: '/filme/:id', component: Filme },
+  {path: '/login', component: login},
+
+  // Nova rota para a tela de cadastro
+  { path: '/cadastro', component: Cadastro }
 ]
 
 const router = createRouter({

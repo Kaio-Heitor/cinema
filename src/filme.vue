@@ -17,23 +17,76 @@ const movies = [
       { nome: "Zoë Kravitz", foto: "https://imgs.search.brave.com/PqsEop1LR-_GlFPh3CR9YCI4V_4GnvyyzSvNnZkcJEk/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi9kL2QyL1pv/ZV9LcmF2aXR6XzIw/MjBfZHZuYV9zdHVk/aW9fMi5qcGcvNTEy/cHgtWm9lX0tyYXZp/dHpfMjAyMF9kdm5h/X3N0dWRpb18yLmpw/Zw" },
       { nome: "Paul Dano", foto: "https://imgs.search.brave.com/C8bHagaQKne9FeP2MiYkl47p80bzvJBK3zuvVNFSIoc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1qTXdNekUx/T1RjME9GNUJNbDVC/YW5CblhrRnRaVGN3/TURVMk5UZzBOd0BA/Ll9WMV8uanBn" }
     ],
-    sinopse: "Batman investiga a corrupção em Gotham City enquanto persegue o Charada, um assassino mascarado que tem como alvo a elite da cidade.",
+    sinopse: "Após dois anos espreitando as ruas como Batman, Bruce Wayne se encontra nas profundezas mais sombrias de Gotham City. Com poucos aliados confiáveis, o vigilante solitário se estabelece como a personificação da vingança para a população.",
     image: "https://uauposters.com.br/media/catalog/product/cache/1/small_image/333x500/9df78eab33525d08d6e5fb8d27136e95/2/5/258820220222-uau-posters-the-batman-filmes-1.jpg",
     sessoes: ["24 OUT", "25 OUT", "26 OUT", "27 OUT"]
   },
   { 
     id: 2, 
-    title: "SONIC 3", 
+    title: "Homem-Aranha ", 
     format: "DIGITAL 2D",
     elenco: [
       { nome: "Jim Carrey", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jim" },
       { nome: "Ben Schwartz", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Ben" },
       { nome: "Idris Elba", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Idris" }
     ],
-    sinopse: "Sonic, Knuckles e Tails devem se reunir para enfrentar Shadow, um novo e poderoso adversário que surge buscando vingança.",
-    image: "https://image.tmdb.org/t/p/w500/d8R0u49XYp8clveYgc9R09YI6Vf.jpg",
+    sinopse: "Ao ser picado por uma aranha geneticamente modificada em uma demonstração científica, o jovem nerd Peter Parker ganha superpoderes. Inicialmente, ele pretende usá-los para ganhar dinheiro, adotando o nome de Homem-Aranha e se apresentando em lutas de exibição. Porém, ao presenciar o assassinato de seu tio Ben e sentir-se culpado, Peter decide não mais usar seus poderes para proveito próprio e sim para enfrentar o mal, tendo como seu primeiro grande desafio o psicótico Duende Verde.",
+    image: "https://m.media-amazon.com/images/S/pv-target-images/4398b4f69fe976eeb6cad4f48cf7a22c5280b245a0e832150e4ef4108c0c66bd.jpg",
     sessoes: ["24 OUT", "25 OUT", "26 OUT"]
-  }
+  },
+  {
+    id: 3, 
+    title: "Hellraiser", 
+    format: "IMAX 3D",
+    elenco: [
+      { nome: "Jamie Clayton", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jamie" },
+      { nome: "Adriana Chechik", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Adriana" },
+      { nome: "Brandon Flynn", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Brandon" }
+    ],
+    sinopse: "Após adquirir uma caixa de quebra-cabeça antiga, Riley e seu namorado são transportados para um labirinto de horror onde encontram os Cenobitas, seres interdimensionais que oferecem prazeres indescritíveis a um preço terrível.",
+    image: "https://uauposters.com.br/media/catalog/product/cache/1/thumbnail/800x930/9df78eab33525d08d6e5fb8d27136e95/8/0/800820251110-uau-posters-hellraiser-terror-filmes.jpg",
+    sessoes: ["24 OUT", "25 OUT", "26 OUT", "27 OUT", "28 OUT"]
+  },
+  {
+    id: 4, 
+    title: "Interstellar", 
+    format: "IMAX 3D",
+    elenco: [
+      { nome: "Matthew McConaughey", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Matthew" },
+      { nome: "Anne Hathaway", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Anne" },
+      { nome: "Jessica Chastain", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jessica" }
+    ],
+    sinopse: "Em um futuro próximo, a Terra está morrendo. Um grupo de exploradores liderados por Cooper é enviado através de um buraco de minhoca perto de Saturno para encontrar um novo lar para a humanidade.",
+    image: "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    sessoes: ["24 OUT", "25 OUT", "26 OUT ", "27 OUT ", "28 OUT", "29 OUT"] 
+  },
+  {
+    id: 5, 
+    title: "Doutor Estranho", 
+    format: "DIGITAL 2D",
+    elenco: [
+      { nome: "Benedict Cumberbatch", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Benedict" },
+      { nome: "Chiwetel Ejiofor", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Chiwetel" },
+      { nome: "Rachel McAdams", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Rachel" }, 
+    ],
+    sinopse: "Após um acidente de carro destruir suas mãos, o arrogante cirurgião Dr. Stephen Strange busca cura e acaba descobrindo o mundo oculto da magia e das dimensões alternativas.",
+    image: "https://www.papodecinema.com.br/wp-content/uploads/2016/05/20160510-doutor-estranho-papo-de-cinema-01.webp",
+    sessoes: ["24 OUT", "25 OUT", "26 OUT", "27 OUT ", "28 OUT", "29 OUT", "30 OUT"]
+  },
+  {
+    id: 6,
+    title: "Homem de Ferro",
+    format: "IMAX 3D",
+    elenco: [
+      { nome: "Robert Downey Jr.", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Robert" },
+      { nome: "Gwyneth Paltrow", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Gwyneth" },
+      { nome: "Jeff Bridges", foto: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jeff" }
+  ],
+  sinopse: "Tony Stark, um bilionário industrial e mestre engenheiro, constrói uma armadura tecnologicamente avançada para combater o crime após ser mantido refém.",
+  image: "https://m.media-amazon.com/images/S/pv-target-images/136bfedaefe209e50d9267664f50059e3de80d64e74d8e61078f7cb11dd87b16.jpg",
+  sessoes: ["24 OUT", "25 OUT", "26 OUT", "27 OUT", "28 OUT"]
+}
+
 ]
 
 watchEffect(() => {
@@ -60,7 +113,7 @@ watchEffect(() => {
 
     <div v-if="movie" class="p-6 md:p-20 flex flex-col md:flex-row gap-12 text-left">
       
-      <div class="w-full md:w-[350px] aspect-[2/3] rounded-[40px] overflow-hidden border-2 border-cyan-400/20 shadow-[0_0_50px_rgba(34,211,238,0.15)] flex-shrink-0">
+      <div class="w-full md:w-87.5 aspect-2/3 rounded-[40px] overflow-hidden border-2 border-cyan-400/20 shadow-[0_0_50px_rgba(34,211,238,0.15)] shrink-0">
         <img :src="movie.image" class="w-full h-full object-cover">
       </div>
 
